@@ -1,0 +1,21 @@
+# Ignore trained model files
+models/*.pth
+
+# Python cache
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Torch cache
+torch_cache/
+
+# Dataset
+data/
+
+# macOS
+.DS_Store
+
