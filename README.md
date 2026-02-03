@@ -121,7 +121,7 @@ python src/evaluate.py
 
 ### 5. Generate accuracy vs sparsity plot
 
-Computes accuracy at multiple sparsity levels (0%, 10%, …, 80%) and plots the curve:
+Computes accuracy at multiple sparsity levels (0%, 10%, 30%, 50%) and plots the trade-off curve:
 
 ```bash
 python src/plot.py
@@ -150,17 +150,17 @@ python -m pytest tests/test_pruning.py -v
 EVALUATION RESULTS
 ============================================================
 
-Before Pruning:
-  Accuracy:  68.50%
-  Sparsity: 0.00%
-  Params:   11,173,962
+Baseline (Before Pruning):
+  Accuracy:           91.34%
+  Sparsity:           0.00%
+  Total parameters:   11,181,642
 
-After Pruning:
-  Accuracy:  65.20%
-  Sparsity: 30.02%
-  Params:   11,173,962
-  Non-zero:  7,821,773
-  Size reduction: 30.02%
+Pruned (After Pruning):
+  Accuracy:           91.96%
+  Sparsity:           29.99%
+  Total parameters:   11,181,642
+  Non-zero parameters: 7,821,958
+  Size reduction:      30.05%
 
 ============================================================
 ```
